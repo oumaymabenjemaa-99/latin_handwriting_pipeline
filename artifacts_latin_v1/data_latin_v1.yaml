@@ -1,0 +1,12 @@
+train: /content/hand_print_proj/yolo/train/images
+val: /content/hand_print_proj/yolo/val/images
+test: /content/hand_print_proj/yolo/test/images
+nc: 1
+names:
+- handwritting
+roboflow:
+  workspace: mastere
+  project: latin_det-hm7eu
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mastere/latin_det-hm7eu/dataset/2

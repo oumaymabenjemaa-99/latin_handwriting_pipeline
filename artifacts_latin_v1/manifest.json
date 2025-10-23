@@ -1,0 +1,10 @@
+{
+  "weights": "/content/drive/MyDrive/latin_hw_detector_v1/best_latin_v1.pt",
+  "onnx": "/content/drive/MyDrive/latin_hw_detector_v1/best_latin_v1.onnx",
+  "torchscript": "/content/drive/MyDrive/latin_hw_detector_v1/best_latin_v1.torchscript",
+  "data_yaml": "/content/drive/MyDrive/latin_hw_detector_v1/data_latin_v1.yaml",
+  "imgsz": 1280,
+  "classes": [
+    "handwritting"
+  ]
+}
